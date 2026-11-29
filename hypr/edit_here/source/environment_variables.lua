@@ -1,0 +1,5 @@
+-- USER CONFIGURATION: environment_variables.lua (cursor vars managed by dusky_cursor.py)
+hl.env("XCURSOR_SIZE", "25")
+hl.env("HYPRCURSOR_SIZE", "25")
+hl.env("XCURSOR_THEME", "Bibata-Modern-Classic")
+hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Classic")
