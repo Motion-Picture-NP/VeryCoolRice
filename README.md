@@ -9,7 +9,7 @@ Hyprland rice (Noctalia shell)
 <p> Wallpapers <p>
 <p align=:"center">
 	<img src="Wallpapers/blue-black-forest.jpg" width="45%">
-	<img src="Wallpapers/bluer-black-forest.jpg" width="45%">
+	<img src="Wallpapers/bluer-black-forest.png" width="45%">
 	<img src="Wallpapers/car-wreck.png" width="45%">
 	<img src="Wallpapers/purpled-night.jpg" width="45%">
 </p>
