@@ -1,5 +1,5 @@
 -- Managed by the Noctalia cursor plugin - edits here are overwritten.
-hl.env("XCURSOR_THEME", "breeze_cursors")
+hl.env("XCURSOR_THEME", "Bibata-Modern-Classic")
 hl.env("XCURSOR_SIZE", "25")
 hl.config({
     cursor = {
